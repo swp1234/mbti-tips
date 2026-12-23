@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mbti-tips-v3-viral1';
+const CACHE_NAME = 'mbti-tips-v4-viral1';
 const urlsToCache = [
   './',
   './index.html',
